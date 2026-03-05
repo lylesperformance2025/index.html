@@ -1,0 +1,1444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NBPA | VP of Player Health, Performance & Innovation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #0B1929;
+    --navy-mid: #152B45;
+    --navy-light: #1E3D5C;
+    --gold: #C8922A;
+    --gold-light: #E8B84B;
+    --gold-pale: #F5E9CC;
+    --teal: #0E8C7E;
+    --teal-light: #12A896;
+    --teal-pale: #E0F5F2;
+    --white: #FFFFFF;
+    --off-white: #F7F4EF;
+    --gray-light: #EDEAE4;
+    --gray-mid: #9A9590;
+    --gray-dark: #3D3A35;
+    --red-soft: #C0392B;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--navy);
+    color: var(--white);
+    overflow-x: hidden;
+  }
+
+  /* ── NAV ── */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    background: rgba(11, 25, 41, 0.96);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(200, 146, 42, 0.2);
+    padding: 0 40px;
+    display: flex; align-items: center; justify-content: space-between;
+    height: 64px;
+  }
+  .nav-logo {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 22px;
+    letter-spacing: 3px;
+    color: var(--gold);
+  }
+  .nav-logo span { color: var(--white); }
+  .nav-links {
+    display: flex; gap: 32px; list-style: none;
+  }
+  .nav-links a {
+    color: rgba(255,255,255,0.65);
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    transition: color 0.2s;
+  }
+  .nav-links a:hover { color: var(--gold-light); }
+
+  /* ── HERO ── */
+  .hero {
+    min-height: 100vh;
+    display: flex; flex-direction: column; justify-content: center;
+    position: relative;
+    padding: 120px 80px 80px;
+    overflow: hidden;
+  }
+  .hero-grid-bg {
+    position: absolute; inset: 0;
+    background-image:
+      linear-gradient(rgba(200, 146, 42, 0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(200, 146, 42, 0.04) 1px, transparent 1px);
+    background-size: 60px 60px;
+    animation: gridDrift 20s ease-in-out infinite alternate;
+  }
+  @keyframes gridDrift { from { transform: translate(0,0); } to { transform: translate(10px, 10px); } }
+
+  .hero-glow {
+    position: absolute;
+    width: 700px; height: 700px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(14, 140, 126, 0.12) 0%, transparent 70%);
+    top: -100px; right: -200px;
+    pointer-events: none;
+  }
+  .hero-glow-2 {
+    position: absolute;
+    width: 500px; height: 500px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(200, 146, 42, 0.08) 0%, transparent 70%);
+    bottom: 0; left: -100px;
+    pointer-events: none;
+  }
+
+  .hero-eyebrow {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 24px;
+    opacity: 0;
+    animation: fadeUp 0.8s 0.2s forwards;
+  }
+  .hero-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(56px, 7vw, 100px);
+    line-height: 0.95;
+    letter-spacing: 2px;
+    max-width: 900px;
+    opacity: 0;
+    animation: fadeUp 0.8s 0.4s forwards;
+  }
+  .hero-title .accent { color: var(--gold); }
+  .hero-title .teal { color: var(--teal-light); }
+
+  .hero-sub {
+    font-family: 'DM Serif Display', serif;
+    font-style: italic;
+    font-size: clamp(18px, 2vw, 26px);
+    color: rgba(255,255,255,0.6);
+    max-width: 640px;
+    margin-top: 24px;
+    line-height: 1.5;
+    opacity: 0;
+    animation: fadeUp 0.8s 0.6s forwards;
+  }
+
+  .hero-tags {
+    display: flex; flex-wrap: wrap; gap: 12px;
+    margin-top: 40px;
+    opacity: 0;
+    animation: fadeUp 0.8s 0.8s forwards;
+  }
+  .hero-tag {
+    padding: 8px 18px;
+    border: 1px solid rgba(200, 146, 42, 0.4);
+    border-radius: 2px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--gold-light);
+    background: rgba(200, 146, 42, 0.06);
+  }
+
+  .hero-scroll {
+    position: absolute; bottom: 40px; left: 80px;
+    display: flex; align-items: center; gap: 12px;
+    color: rgba(255,255,255,0.35);
+    font-size: 11px; letter-spacing: 2px; text-transform: uppercase;
+    opacity: 0; animation: fadeUp 0.8s 1.2s forwards;
+  }
+  .scroll-line {
+    width: 40px; height: 1px;
+    background: rgba(200,146,42,0.4);
+    animation: scrollPulse 2s ease-in-out infinite;
+  }
+  @keyframes scrollPulse { 0%,100% { opacity: 0.4; width: 40px; } 50% { opacity: 1; width: 60px; } }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* ── SECTION SHELLS ── */
+  section {
+    padding: 100px 80px;
+  }
+  section.light {
+    background: var(--off-white);
+    color: var(--navy);
+  }
+  section.mid {
+    background: var(--navy-mid);
+  }
+  section.dark {
+    background: var(--navy);
+  }
+  section.teal-bg {
+    background: var(--teal);
+    color: var(--white);
+  }
+
+  .section-label {
+    font-size: 11px; font-weight: 600;
+    letter-spacing: 4px; text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 16px;
+  }
+  section.light .section-label { color: var(--teal); }
+
+  .section-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(36px, 4vw, 56px);
+    letter-spacing: 1px;
+    line-height: 1;
+    margin-bottom: 20px;
+  }
+  section.light .section-title { color: var(--navy); }
+
+  .section-body {
+    font-size: 17px;
+    line-height: 1.75;
+    color: rgba(255,255,255,0.72);
+    max-width: 720px;
+  }
+  section.light .section-body { color: var(--gray-dark); }
+
+  .divider {
+    width: 60px; height: 3px;
+    background: var(--gold);
+    margin: 24px 0 40px;
+  }
+  section.light .divider { background: var(--teal); }
+
+  /* ── THE OPPORTUNITY STRIP ── */
+  .opportunity-strip {
+    background: var(--gold);
+    padding: 28px 80px;
+    display: flex; align-items: center; gap: 60px;
+    overflow: hidden;
+  }
+  .opp-stat {
+    text-align: center; flex-shrink: 0;
+  }
+  .opp-number {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 52px; color: var(--navy);
+    line-height: 1;
+  }
+  .opp-label {
+    font-size: 11px; font-weight: 600;
+    letter-spacing: 2px; text-transform: uppercase;
+    color: rgba(11,25,41,0.65);
+    margin-top: 4px;
+  }
+  .opp-divider { width: 1px; height: 60px; background: rgba(11,25,41,0.2); flex-shrink: 0; }
+
+  /* ── ROLE OVERVIEW ── */
+  .role-overview-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+    margin-top: 60px;
+    border: 1px solid rgba(200,146,42,0.2);
+  }
+  .role-overview-card {
+    padding: 48px;
+    border-right: 1px solid rgba(200,146,42,0.2);
+    border-bottom: 1px solid rgba(200,146,42,0.2);
+    position: relative;
+    overflow: hidden;
+    transition: background 0.3s;
+  }
+  .role-overview-card:hover {
+    background: rgba(200,146,42,0.04);
+  }
+  .role-overview-card:nth-child(2n) { border-right: none; }
+  .role-overview-card:nth-last-child(-n+2) { border-bottom: none; }
+  .card-number {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 80px;
+    color: rgba(200,146,42,0.08);
+    position: absolute;
+    top: 10px; right: 20px;
+    line-height: 1;
+    pointer-events: none;
+  }
+  .card-icon {
+    font-size: 28px; margin-bottom: 16px;
+  }
+  .card-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 26px;
+    letter-spacing: 1px;
+    color: var(--gold-light);
+    margin-bottom: 12px;
+  }
+  .card-body {
+    font-size: 15px;
+    line-height: 1.7;
+    color: rgba(255,255,255,0.65);
+  }
+
+  /* ── PILLARS ── */
+  .pillars-container {
+    margin-top: 60px;
+    display: flex; flex-direction: column; gap: 2px;
+  }
+  .pillar {
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    min-height: 160px;
+    cursor: pointer;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    border: 1px solid rgba(200,146,42,0.12);
+    background: rgba(255,255,255,0.02);
+  }
+  .pillar:hover {
+    border-color: rgba(200,146,42,0.4);
+    background: rgba(200,146,42,0.04);
+  }
+  .pillar-left {
+    background: var(--navy-mid);
+    padding: 40px;
+    display: flex; flex-direction: column; justify-content: center;
+    border-right: 3px solid var(--gold);
+    position: relative;
+  }
+  .pillar:nth-child(2) .pillar-left { border-right-color: var(--teal-light); }
+  .pillar:nth-child(3) .pillar-left { border-right-color: #9B59B6; }
+  .pillar:nth-child(4) .pillar-left { border-right-color: #E74C3C; }
+  .pillar:nth-child(5) .pillar-left { border-right-color: #2ECC71; }
+  .pillar:nth-child(6) .pillar-left { border-right-color: #3498DB; }
+
+  .pillar-num {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 11px; letter-spacing: 3px;
+    color: rgba(255,255,255,0.3);
+    margin-bottom: 8px;
+  }
+  .pillar-name {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 22px;
+    letter-spacing: 1px;
+    color: var(--white);
+    line-height: 1.1;
+  }
+  .pillar-tag {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 4px 10px;
+    background: rgba(200,146,42,0.15);
+    border-radius: 2px;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--gold);
+    font-weight: 600;
+    width: fit-content;
+  }
+  .pillar:nth-child(2) .pillar-tag { background: rgba(14,140,126,0.15); color: var(--teal-light); }
+  .pillar:nth-child(3) .pillar-tag { background: rgba(155,89,182,0.15); color: #BB8FCE; }
+  .pillar:nth-child(4) .pillar-tag { background: rgba(231,76,60,0.15); color: #F1948A; }
+  .pillar:nth-child(5) .pillar-tag { background: rgba(46,204,113,0.15); color: #7DCEA0; }
+  .pillar:nth-child(6) .pillar-tag { background: rgba(52,152,219,0.15); color: #7FB3D3; }
+
+  .pillar-right {
+    padding: 40px 48px;
+    display: flex; flex-direction: column; justify-content: center;
+  }
+  .pillar-headline {
+    font-family: 'DM Serif Display', serif;
+    font-size: 18px;
+    color: rgba(255,255,255,0.9);
+    margin-bottom: 16px;
+    font-style: italic;
+  }
+  .pillar-bullets {
+    list-style: none;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px 32px;
+  }
+  .pillar-bullets li {
+    font-size: 14px;
+    color: rgba(255,255,255,0.6);
+    line-height: 1.5;
+    padding-left: 16px;
+    position: relative;
+  }
+  .pillar-bullets li::before {
+    content: '→';
+    position: absolute; left: 0;
+    color: var(--gold);
+    font-size: 12px;
+  }
+  .pillar:nth-child(2) .pillar-bullets li::before { color: var(--teal-light); }
+  .pillar:nth-child(3) .pillar-bullets li::before { color: #BB8FCE; }
+  .pillar:nth-child(4) .pillar-bullets li::before { color: #F1948A; }
+  .pillar:nth-child(5) .pillar-bullets li::before { color: #7DCEA0; }
+  .pillar:nth-child(6) .pillar-bullets li::before { color: #7FB3D3; }
+
+  /* ── FACILITY SECTION ── */
+  .facility-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 1px;
+    background: rgba(200,146,42,0.15);
+    margin-top: 60px;
+    border: 1px solid rgba(200,146,42,0.15);
+  }
+  .facility-zone {
+    background: var(--navy-mid);
+    padding: 36px;
+    position: relative;
+    overflow: hidden;
+    transition: background 0.3s;
+  }
+  .facility-zone:hover { background: rgba(200,146,42,0.06); }
+  .zone-category {
+    font-size: 10px; font-weight: 700;
+    letter-spacing: 3px; text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 12px;
+  }
+  .zone-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 22px;
+    letter-spacing: 1px;
+    color: var(--white);
+    margin-bottom: 16px;
+  }
+  .zone-list {
+    list-style: none;
+  }
+  .zone-list li {
+    font-size: 13px;
+    color: rgba(255,255,255,0.55);
+    padding: 5px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+    line-height: 1.4;
+  }
+  .zone-list li:last-child { border-bottom: none; }
+
+  /* ── INNOVATION HUB ── */
+  .hub-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    margin-top: 60px;
+  }
+  .hub-card {
+    background: var(--navy-mid);
+    border: 1px solid rgba(200,146,42,0.15);
+    padding: 44px;
+    position: relative;
+    overflow: hidden;
+    transition: border-color 0.3s, transform 0.3s;
+  }
+  .hub-card:hover {
+    border-color: rgba(200,146,42,0.5);
+    transform: translateY(-4px);
+  }
+  .hub-card-accent {
+    position: absolute; top: 0; left: 0;
+    width: 4px; height: 100%;
+  }
+  .hub-card:nth-child(1) .hub-card-accent { background: var(--gold); }
+  .hub-card:nth-child(2) .hub-card-accent { background: var(--teal-light); }
+  .hub-card:nth-child(3) .hub-card-accent { background: #9B59B6; }
+  .hub-card:nth-child(4) .hub-card-accent { background: #E74C3C; }
+  .hub-card-label {
+    font-size: 10px; font-weight: 700;
+    letter-spacing: 3px; text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 12px;
+  }
+  .hub-card:nth-child(2) .hub-card-label { color: var(--teal-light); }
+  .hub-card:nth-child(3) .hub-card-label { color: #BB8FCE; }
+  .hub-card:nth-child(4) .hub-card-label { color: #F1948A; }
+  .hub-card-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 28px;
+    letter-spacing: 1px;
+    margin-bottom: 16px;
+  }
+  .hub-card-body {
+    font-size: 15px;
+    line-height: 1.7;
+    color: rgba(255,255,255,0.65);
+    margin-bottom: 20px;
+  }
+  .hub-card-items {
+    list-style: none; display: flex; flex-direction: column; gap: 8px;
+  }
+  .hub-card-items li {
+    font-size: 13px;
+    color: rgba(255,255,255,0.55);
+    display: flex; align-items: flex-start; gap: 8px;
+  }
+  .hub-card-items li::before {
+    content: '▸';
+    color: var(--gold);
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+  .hub-card:nth-child(2) .hub-card-items li::before { color: var(--teal-light); }
+  .hub-card:nth-child(3) .hub-card-items li::before { color: #BB8FCE; }
+  .hub-card:nth-child(4) .hub-card-items li::before { color: #F1948A; }
+
+  /* ── NATIONWIDE NETWORK ── */
+  .network-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 60px;
+  }
+  .network-card {
+    background: var(--white);
+    padding: 36px;
+    border-radius: 2px;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+    color: var(--navy);
+  }
+  .network-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+  }
+  .network-card-bar {
+    position: absolute; top: 0; left: 0; right: 0;
+    height: 4px;
+  }
+  .network-card:nth-child(1) .network-card-bar { background: var(--gold); }
+  .network-card:nth-child(2) .network-card-bar { background: var(--teal); }
+  .network-card:nth-child(3) .network-card-bar { background: #9B59B6; }
+  .network-card:nth-child(4) .network-card-bar { background: #E74C3C; }
+  .network-card:nth-child(5) .network-card-bar { background: #2ECC71; }
+  .network-card:nth-child(6) .network-card-bar { background: #3498DB; }
+  .network-type {
+    font-size: 10px; font-weight: 700;
+    letter-spacing: 3px; text-transform: uppercase;
+    color: var(--teal);
+    margin-bottom: 10px;
+  }
+  .network-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 22px;
+    letter-spacing: 1px;
+    color: var(--navy);
+    margin-bottom: 12px;
+  }
+  .network-body {
+    font-size: 14px;
+    line-height: 1.65;
+    color: var(--gray-dark);
+  }
+
+  /* ── AI SECTION ── */
+  .ai-layout {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 80px;
+    align-items: start;
+    margin-top: 60px;
+  }
+  .ai-feature-list {
+    display: flex; flex-direction: column; gap: 2px;
+  }
+  .ai-feature {
+    display: flex; align-items: flex-start; gap: 20px;
+    padding: 24px 28px;
+    background: rgba(14, 140, 126, 0.05);
+    border: 1px solid rgba(14,140,126,0.15);
+    transition: all 0.3s;
+  }
+  .ai-feature:hover {
+    background: rgba(14,140,126,0.1);
+    border-color: rgba(14,140,126,0.4);
+  }
+  .ai-feature-icon {
+    font-size: 22px; flex-shrink: 0; margin-top: 2px;
+  }
+  .ai-feature-content {}
+  .ai-feature-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 18px;
+    letter-spacing: 1px;
+    color: var(--teal-light);
+    margin-bottom: 6px;
+  }
+  .ai-feature-desc {
+    font-size: 14px;
+    line-height: 1.6;
+    color: rgba(255,255,255,0.6);
+  }
+  .ai-right {}
+  .ai-callout {
+    background: var(--teal);
+    padding: 44px;
+    margin-bottom: 24px;
+  }
+  .ai-callout-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 32px;
+    letter-spacing: 1px;
+    margin-bottom: 16px;
+  }
+  .ai-callout-body {
+    font-size: 15px;
+    line-height: 1.7;
+    color: rgba(255,255,255,0.85);
+  }
+  .ai-saving-box {
+    background: var(--navy-mid);
+    border: 1px solid rgba(200,146,42,0.25);
+    padding: 32px;
+  }
+  .ai-saving-title {
+    font-size: 11px; font-weight: 600;
+    letter-spacing: 3px; text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 16px;
+  }
+  .ai-saving-item {
+    display: flex; justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+    font-size: 14px;
+    color: rgba(255,255,255,0.65);
+  }
+  .ai-saving-item:last-child { border-bottom: none; }
+  .ai-saving-value {
+    font-weight: 600;
+    color: var(--teal-light);
+  }
+
+  /* ── QUALIFICATIONS ── */
+  .quals-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    margin-top: 60px;
+  }
+  .quals-block {}
+  .quals-block-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 20px;
+    letter-spacing: 2px;
+    color: var(--navy);
+    padding-bottom: 12px;
+    border-bottom: 2px solid var(--teal);
+    margin-bottom: 20px;
+  }
+  .quals-list {
+    list-style: none;
+    display: flex; flex-direction: column; gap: 10px;
+  }
+  .quals-list li {
+    display: flex; align-items: flex-start; gap: 12px;
+    font-size: 15px;
+    line-height: 1.55;
+    color: var(--gray-dark);
+  }
+  .quals-list li::before {
+    content: '✓';
+    color: var(--teal);
+    font-weight: 700;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+  .quals-block.preferred .quals-block-title { border-bottom-color: var(--gold); }
+  .quals-block.preferred .quals-list li::before { color: var(--gold); }
+
+  /* ── KEKE SECTION ── */
+  .keke-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+  }
+  .keke-left {}
+  .keke-name {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 64px;
+    letter-spacing: 2px;
+    line-height: 0.9;
+    margin-bottom: 8px;
+  }
+  .keke-name span { color: var(--gold); }
+  .keke-title-line {
+    font-size: 13px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.45);
+    margin-bottom: 32px;
+  }
+  .keke-body {
+    font-size: 16px;
+    line-height: 1.75;
+    color: rgba(255,255,255,0.72);
+    margin-bottom: 32px;
+  }
+  .keke-creds {
+    display: flex; flex-wrap: wrap; gap: 8px;
+  }
+  .keke-cred {
+    padding: 6px 14px;
+    background: rgba(200,146,42,0.1);
+    border: 1px solid rgba(200,146,42,0.25);
+    border-radius: 2px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: var(--gold-light);
+  }
+  .keke-right {}
+  .strength-list {
+    display: flex; flex-direction: column; gap: 2px;
+  }
+  .strength-item {
+    display: grid;
+    grid-template-columns: 48px 1fr;
+    gap: 20px;
+    padding: 20px 24px;
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(255,255,255,0.06);
+    align-items: flex-start;
+    transition: background 0.2s;
+  }
+  .strength-item:hover { background: rgba(200,146,42,0.05); }
+  .strength-num {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 36px;
+    color: rgba(200,146,42,0.3);
+    line-height: 1;
+    text-align: center;
+  }
+  .strength-content {}
+  .strength-title {
+    font-weight: 600;
+    font-size: 15px;
+    color: var(--white);
+    margin-bottom: 4px;
+  }
+  .strength-desc {
+    font-size: 13px;
+    color: rgba(255,255,255,0.5);
+    line-height: 1.55;
+  }
+
+  /* ── FOOTER ── */
+  footer {
+    background: #060F18;
+    padding: 60px 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid rgba(200,146,42,0.15);
+  }
+  .footer-logo {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 28px;
+    letter-spacing: 3px;
+    color: var(--gold);
+  }
+  .footer-tagline {
+    font-family: 'DM Serif Display', serif;
+    font-style: italic;
+    font-size: 16px;
+    color: rgba(255,255,255,0.4);
+    margin-top: 4px;
+  }
+  .footer-right {
+    text-align: right;
+    font-size: 13px;
+    color: rgba(255,255,255,0.3);
+    line-height: 1.8;
+  }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 900px) {
+    section { padding: 60px 32px; }
+    .hero { padding: 100px 32px 60px; }
+    nav { padding: 0 20px; }
+    .nav-links { display: none; }
+    .role-overview-grid { grid-template-columns: 1fr; }
+    .role-overview-card { border-right: none; }
+    .role-overview-card:nth-last-child(-n+2) { border-bottom: 1px solid rgba(200,146,42,0.2); }
+    .role-overview-card:last-child { border-bottom: none; }
+    .pillar { grid-template-columns: 1fr; }
+    .pillar-left { border-right: none; border-bottom: 3px solid var(--gold); }
+    .pillar-bullets { grid-template-columns: 1fr; }
+    .facility-layout { grid-template-columns: 1fr; }
+    .hub-layout { grid-template-columns: 1fr; }
+    .network-grid { grid-template-columns: 1fr 1fr; }
+    .ai-layout { grid-template-columns: 1fr; }
+    .quals-layout { grid-template-columns: 1fr; }
+    .keke-layout { grid-template-columns: 1fr; }
+    .opportunity-strip { flex-wrap: wrap; padding: 28px 32px; }
+    footer { flex-direction: column; gap: 24px; text-align: center; }
+    .footer-right { text-align: center; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">NBPA <span>// PLAYER PERFORMANCE</span></div>
+  <ul class="nav-links">
+    <li><a href="#role">The Role</a></li>
+    <li><a href="#pillars">Pillars</a></li>
+    <li><a href="#facility">LA Facility</a></li>
+    <li><a href="#hub">Innovation Hub</a></li>
+    <li><a href="#network">National Network</a></li>
+    <li><a href="#ai">AI Systems</a></li>
+    <li><a href="#qualifications">Qualifications</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero dark" id="hero">
+  <div class="hero-grid-bg"></div>
+  <div class="hero-glow"></div>
+  <div class="hero-glow-2"></div>
+  <div class="hero-eyebrow">NBPA · Los Angeles · New Role Proposal</div>
+  <h1 class="hero-title">
+    VP OF <span class="accent">PLAYER</span><br>
+    HEALTH, <span class="teal">PERFORMANCE</span><br>
+    & INNOVATION
+  </h1>
+  <p class="hero-sub">Building the most advanced, player-owned health and performance ecosystem in professional sports — from the LA facility to every market in the league.</p>
+  <div class="hero-tags">
+    <span class="hero-tag">Facility Launch</span>
+    <span class="hero-tag">Sports Innovation Hub</span>
+    <span class="hero-tag">Nationwide Care Network</span>
+    <span class="hero-tag">AI-Powered Analytics</span>
+    <span class="hero-tag">University Partnerships</span>
+    <span class="hero-tag">Technology Validation</span>
+    <span class="hero-tag">Player Investment Access</span>
+  </div>
+  <div class="hero-scroll"><div class="scroll-line"></div> Scroll to explore</div>
+</section>
+
+<!-- OPPORTUNITY STRIP -->
+<div class="opportunity-strip">
+  <div class="opp-stat">
+    <div class="opp-number">450</div>
+    <div class="opp-label">Active NBA Players</div>
+  </div>
+  <div class="opp-divider"></div>
+  <div class="opp-stat">
+    <div class="opp-number">30</div>
+    <div class="opp-label">Markets to Support</div>
+  </div>
+  <div class="opp-divider"></div>
+  <div class="opp-stat">
+    <div class="opp-number">1</div>
+    <div class="opp-label">Player-Owned Facility</div>
+  </div>
+  <div class="opp-divider"></div>
+  <div class="opp-stat">
+    <div class="opp-number">∞</div>
+    <div class="opp-label">Investment Upside</div>
+  </div>
+  <div class="opp-divider"></div>
+  <div style="flex: 1; font-family: 'DM Serif Display', serif; font-style: italic; font-size: 18px; color: rgba(11,25,41,0.75); line-height: 1.5;">
+    "For the first time, the union owns the infrastructure. This role makes it matter."
+  </div>
+</div>
+
+<!-- ROLE OVERVIEW -->
+<section class="mid" id="role">
+  <div class="section-label">The Role</div>
+  <h2 class="section-title">A New Kind of<br>Leadership Position</h2>
+  <div class="divider"></div>
+  <p class="section-body">This is not a traditional sports medicine or S&C role. It is a system-level position — one that simultaneously activates a new physical facility, builds a national care network, validates and commercializes emerging technology, and redefines what the NBPA can deliver to its players on and off the court. It requires a rare combination of clinical depth, executive leadership, and entrepreneurial vision.</p>
+
+  <div class="role-overview-grid">
+    <div class="role-overview-card">
+      <div class="card-number">01</div>
+      <div class="card-icon">🏗️</div>
+      <div class="card-title">Facility Activation & Operations</div>
+      <div class="card-body">Lead the full buildout and launch of the NBPA's Los Angeles training facility — from hiring decisions and technology procurement to programming, scheduling, and operational standards. This facility becomes the flagship expression of NBPA player health strategy.</div>
+    </div>
+    <div class="role-overview-card">
+      <div class="card-number">02</div>
+      <div class="card-icon">🔬</div>
+      <div class="card-title">Technology Validation & Innovation</div>
+      <div class="card-body">Partner with universities to independently validate performance and health technology before players adopt it. Build the NBPA into the most credible technology evaluation body in professional sports — and give players first-mover access to invest in what passes the test.</div>
+    </div>
+    <div class="role-overview-card">
+      <div class="card-number">03</div>
+      <div class="card-icon">🌐</div>
+      <div class="card-title">Nationwide Player Support Network</div>
+      <div class="card-body">Build a curated, vetted network of second-opinion physicians, physical therapists, nutritionists, sports psychologists, massage therapists, and recovery specialists in every NBA market — so players have access to trusted, NBPA-endorsed care wherever they are during the season.</div>
+    </div>
+    <div class="role-overview-card">
+      <div class="card-number">04</div>
+      <div class="card-icon">🤖</div>
+      <div class="card-title">AI-Powered Analytics & Reporting</div>
+      <div class="card-body">Deploy AI agents to automate data analysis, generate player performance and health reports, and surface actionable insights — reducing the overhead of human capital while dramatically increasing the intelligence available to players and their personal support teams.</div>
+    </div>
+    <div class="role-overview-card">
+      <div class="card-number">05</div>
+      <div class="card-icon">🎓</div>
+      <div class="card-title">University Research Partnerships</div>
+      <div class="card-body">Establish formal research collaborations with leading universities to staff the facility with graduate-level talent, generate peer-reviewed research validating performance technologies, and align with the NBPA Medical Research Foundation's mission to advance sports medicine.</div>
+    </div>
+    <div class="role-overview-card">
+      <div class="card-number">06</div>
+      <div class="card-icon">📐</div>
+      <div class="card-title">System-Level Thinking & Strategy</div>
+      <div class="card-body">Define and drive a coherent, organization-wide philosophy for player health and performance — one that connects the LA facility, the national care network, the innovation programs, and the research partnerships into a single, unified system with measurable outcomes for players.</div>
+    </div>
+  </div>
+</section>
+
+<!-- PILLARS -->
+<section class="dark" id="pillars">
+  <div class="section-label">Responsibilities</div>
+  <h2 class="section-title">Six Pillars of the Role</h2>
+  <div class="divider"></div>
+  <p class="section-body">Each pillar represents a distinct domain of ownership — and together they form a complete, integrated system for advancing NBA player health, performance, and long-term wellbeing.</p>
+
+  <div class="pillars-container">
+
+    <div class="pillar">
+      <div class="pillar-left">
+        <div class="pillar-num">PILLAR 01</div>
+        <div class="pillar-name">FACILITY LAUNCH & OPERATIONS</div>
+        <div class="pillar-tag">Project Management</div>
+      </div>
+      <div class="pillar-right">
+        <div class="pillar-headline">Turn a new facility into the most sought-after offseason destination in the NBA.</div>
+        <ul class="pillar-bullets">
+          <li>Define the full operational model for the LA facility</li>
+          <li>Oversee hiring of all HP, medical, and support staff</li>
+          <li>Select, procure, and integrate performance technology</li>
+          <li>Build player scheduling, programming, and access systems</li>
+          <li>Establish white-glove service standards for players and personal trainers</li>
+          <li>Manage vendor relationships, contracts, and facility SLAs</li>
+          <li>Create player-facing booking, communication, and reporting tools</li>
+          <li>Coordinate with THINK450 on facility-based partnership opportunities</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="pillar">
+      <div class="pillar-left">
+        <div class="pillar-num">PILLAR 02</div>
+        <div class="pillar-name">PLAYER HEALTH & PERFORMANCE SYSTEMS</div>
+        <div class="pillar-tag">Clinical Leadership</div>
+      </div>
+      <div class="pillar-right">
+        <div class="pillar-headline">Design the integrated health and performance infrastructure that serves players year-round — not just in the offseason.</div>
+        <ul class="pillar-bullets">
+          <li>Define evidence-based performance standards for NBA players</li>
+          <li>Build individualized training, recovery, and readiness frameworks</li>
+          <li>Develop in-season continuation-of-care protocols</li>
+          <li>Integrate sports medicine, nutrition, mental performance, and S&C</li>
+          <li>Establish second-opinion pathways for medical decisions</li>
+          <li>Coordinate with team medical staffs to protect player interests</li>
+          <li>Develop return-to-play and injury prevention frameworks</li>
+          <li>Align with NBPA Medical Research Foundation on research priorities</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="pillar">
+      <div class="pillar-left">
+        <div class="pillar-num">PILLAR 03</div>
+        <div class="pillar-name">TECHNOLOGY VALIDATION & INNOVATION HUB</div>
+        <div class="pillar-tag">Sports Innovation</div>
+      </div>
+      <div class="pillar-right">
+        <div class="pillar-headline">Make the NBPA the most trusted validator of performance technology in sports — and give players financial upside in what they help prove works.</div>
+        <ul class="pillar-bullets">
+          <li>Build the NBPA Sports Innovation Hub at the LA facility</li>
+          <li>Design rigorous technology validation protocols with university partners</li>
+          <li>Create a vetted tech portfolio that players and trainers can trust</li>
+          <li>Develop the NBPA equivalent of the NBA Launchpad program</li>
+          <li>Facilitate early-stage investment access for NBPA members</li>
+          <li>Build relationships with performance tech companies for pilot testing</li>
+          <li>Publish technology assessment reports for players and the broader field</li>
+          <li>Coordinate with THINK450 on commercial partnership opportunities</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="pillar">
+      <div class="pillar-left">
+        <div class="pillar-num">PILLAR 04</div>
+        <div class="pillar-name">NATIONWIDE CARE NETWORK</div>
+        <div class="pillar-tag">In-Season Support</div>
+      </div>
+      <div class="pillar-right">
+        <div class="pillar-headline">Ensure that NBPA player support doesn't stop when players leave LA — build a trusted care ecosystem in every NBA market.</div>
+        <ul class="pillar-bullets">
+          <li>Build a curated network of second-opinion physicians in all 30 markets</li>
+          <li>Credential and onboard physical therapists, nutritionists, and massage therapists</li>
+          <li>Create mental performance and sports psychology referral network</li>
+          <li>Develop NBPA provider vetting and quality assurance standards</li>
+          <li>Build player-facing directory and appointment access system</li>
+          <li>Establish data-sharing agreements between providers and NBPA</li>
+          <li>Manage continuity of care across offseason-to-in-season transitions</li>
+          <li>Coordinate support for players' personal trainers and coaches</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="pillar">
+      <div class="pillar-left">
+        <div class="pillar-num">PILLAR 05</div>
+        <div class="pillar-name">UNIVERSITY RESEARCH PARTNERSHIPS</div>
+        <div class="pillar-tag">Academic Collaboration</div>
+      </div>
+      <div class="pillar-right">
+        <div class="pillar-headline">Partner with leading research universities to staff the facility, validate technology, and generate world-class research on NBA player health.</div>
+        <ul class="pillar-bullets">
+          <li>Establish formal MOUs with 3–5 top sports science programs</li>
+          <li>Create graduate student and postdoc placement pipeline at the facility</li>
+          <li>Design collaborative research agenda aligned with NBPA priorities</li>
+          <li>Fund technology validation studies through NBPA Research Foundation</li>
+          <li>Build faculty advisory council for clinical and scientific oversight</li>
+          <li>Publish annual research outputs from NBPA-university collaborations</li>
+          <li>Leverage university credibility to make NBPA the field's authority</li>
+          <li>Create academic pipeline to NBPA full-time roles and facility positions</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="pillar">
+      <div class="pillar-left">
+        <div class="pillar-num">PILLAR 06</div>
+        <div class="pillar-name">AI SYSTEMS & DATA INTELLIGENCE</div>
+        <div class="pillar-tag">Technology Leadership</div>
+      </div>
+      <div class="pillar-right">
+        <div class="pillar-headline">Deploy AI agents to automate reporting, surface insights, and scale the NBPA's intelligence capabilities without scaling headcount.</div>
+        <ul class="pillar-bullets">
+          <li>Design AI agent architecture for player data analysis and reporting</li>
+          <li>Automate health and performance report generation for individual players</li>
+          <li>Build dashboards for players, personal coaches, and NBPA staff</li>
+          <li>Integrate wearable, biometric, and training data into unified profiles</li>
+          <li>Develop AI-driven injury risk flagging and load management alerts</li>
+          <li>Establish data privacy, security, and player consent frameworks</li>
+          <li>Identify and procure best-in-class data infrastructure vendors</li>
+          <li>Reduce overhead via intelligent automation of routine analysis tasks</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- FACILITY SECTION -->
+<section class="light" id="facility">
+  <div class="section-label">LA Facility</div>
+  <h2 class="section-title">Making the Facility<br>The Standard</h2>
+  <div class="divider"></div>
+  <p class="section-body">The NBPA's Los Angeles facility isn't just a place to train — it's the physical embodiment of what the union stands for: player-first, evidence-based, and forward-looking. This role makes that vision real. Every zone below is a domain this VP owns from design through operations.</p>
+
+  <div class="facility-layout">
+    <div class="facility-zone">
+      <div class="zone-category">Performance</div>
+      <div class="zone-title">Training & S&C Floor</div>
+      <ul class="zone-list">
+        <li>Force plate assessment stations</li>
+        <li>GPS/load monitoring integration</li>
+        <li>Individualized programming kiosks</li>
+        <li>AI motion capture systems (Dari / similar)</li>
+        <li>Velocity-based training infrastructure</li>
+        <li>Personal trainer collaboration protocols</li>
+      </ul>
+    </div>
+    <div class="facility-zone">
+      <div class="zone-category">Medical</div>
+      <div class="zone-title">Sports Medicine Suite</div>
+      <ul class="zone-list">
+        <li>Physical therapy and rehab bays</li>
+        <li>Diagnostic imaging access (partnership)</li>
+        <li>Second-opinion physician consultation rooms</li>
+        <li>Blood/biomarker testing station</li>
+        <li>Return-to-play protocol staging</li>
+        <li>HIPAA-compliant data management</li>
+      </ul>
+    </div>
+    <div class="facility-zone">
+      <div class="zone-category">Recovery</div>
+      <div class="zone-title">Recovery & Regeneration Center</div>
+      <ul class="zone-list">
+        <li>Cold & contrast therapy (cryotherapy, pools)</li>
+        <li>Infrared sauna and photobiomodulation</li>
+        <li>Compression therapy (Normatec/similar)</li>
+        <li>Sleep optimization and HRV monitoring</li>
+        <li>Massage and soft tissue therapy suites</li>
+        <li>Circadian lighting systems (BrainLit/similar)</li>
+      </ul>
+    </div>
+    <div class="facility-zone">
+      <div class="zone-category">Nutrition</div>
+      <div class="zone-title">Performance Nutrition Hub</div>
+      <ul class="zone-list">
+        <li>On-site registered sports dietitians</li>
+        <li>Personalized meal planning and prep</li>
+        <li>Supplement testing and validation lab</li>
+        <li>Metabolic testing (RMR, body composition)</li>
+        <li>Gut microbiome and biomarker profiling</li>
+        <li>Player education and nutrition coaching</li>
+      </ul>
+    </div>
+    <div class="facility-zone">
+      <div class="zone-category">Mind</div>
+      <div class="zone-title">Mental Performance Center</div>
+      <ul class="zone-list">
+        <li>Licensed sports psychologists on-site</li>
+        <li>Biofeedback and neurofeedback stations</li>
+        <li>Mental skills coaching and visualization tools</li>
+        <li>Private consultation rooms (confidential)</li>
+        <li>Breathwork, mindfulness, and flow protocols</li>
+        <li>Anonymous crisis referral pathways</li>
+      </ul>
+    </div>
+    <div class="facility-zone">
+      <div class="zone-category">Innovation</div>
+      <div class="zone-title">Sports Innovation Lab</div>
+      <ul class="zone-list">
+        <li>Technology demo and testing environment</li>
+        <li>University research embedded staff</li>
+        <li>Wearable and biometric validation suites</li>
+        <li>Investor pitch and demo space</li>
+        <li>Data infrastructure and analytics server room</li>
+        <li>NBPA Research Foundation collaboration hub</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- INNOVATION HUB -->
+<section class="dark" id="hub">
+  <div class="section-label">Sports Innovation Hub</div>
+  <h2 class="section-title">The NBPA's Own<br>Innovation Engine</h2>
+  <div class="divider"></div>
+  <p class="section-body">THINK450 built the commercial and marketing innovation engine for the NBPA. This role builds the performance and health innovation engine — one that validates technology, creates investment access for players, generates research, and positions the NBPA as the most credible voice in sports performance.</p>
+
+  <div class="hub-layout">
+    <div class="hub-card">
+      <div class="hub-card-accent"></div>
+      <div class="hub-card-label">Validation Program</div>
+      <div class="hub-card-title">Technology Validation Lab</div>
+      <div class="hub-card-body">In partnership with universities, the NBPA conducts independent, peer-reviewed validation studies of emerging performance and health technologies before players are exposed to them. This builds trust, protects players, and gives the NBPA unmatched authority in the space.</div>
+      <ul class="hub-card-items">
+        <li>Rigorous validation protocols developed with faculty partners</li>
+        <li>Annual NBPA-Validated Technology Report published publicly</li>
+        <li>Companies apply to have technology tested at the facility</li>
+        <li>Failed validations kept confidential; passing companies earn NBPA endorsement</li>
+        <li>Feeds directly into the care network's recommended tools</li>
+      </ul>
+    </div>
+    <div class="hub-card">
+      <div class="hub-card-accent"></div>
+      <div class="hub-card-label">Investment Access</div>
+      <div class="hub-card-title">NBPA Player Investment Portal</div>
+      <div class="hub-card-body">Modeled on the NBA Launchpad, but player-owned and player-operated. Technologies that pass NBPA validation gain access to a curated network of NBPA members as potential early-stage investors — with the union providing due diligence, term sheet education, and deal access that most players would never see independently.</div>
+      <ul class="hub-card-items">
+        <li>Validation-to-investment pipeline for certified technologies</li>
+        <li>NBPA provides collective deal access and negotiating leverage</li>
+        <li>Player education on early-stage investment mechanics</li>
+        <li>Coordination with THINK450 on commercial integration potential</li>
+        <li>Annual player-company pitch day at the LA facility</li>
+      </ul>
+    </div>
+    <div class="hub-card">
+      <div class="hub-card-accent"></div>
+      <div class="hub-card-label">Academic Partnerships</div>
+      <div class="hub-card-title">University Research Network</div>
+      <div class="hub-card-body">The NBPA partners with leading sports science and medical research programs to staff the facility with graduate students and postdocs, generate peer-reviewed research, and lend academic credibility to the union's technology assessments. This is also the staffing model that keeps overhead manageable.</div>
+      <ul class="hub-card-items">
+        <li>MOUs with 3–5 universities in Year 1 (USC, UCLA, Oregon, UNC target)</li>
+        <li>Graduate students and postdocs placed at LA facility</li>
+        <li>Joint research publications in peer-reviewed journals</li>
+        <li>Research agenda co-designed with NBPA Medical Research Foundation</li>
+        <li>Faculty advisors provide clinical oversight and scientific rigor</li>
+      </ul>
+    </div>
+    <div class="hub-card">
+      <div class="hub-card-accent"></div>
+      <div class="hub-card-label">Commercialization</div>
+      <div class="hub-card-title">NBPA Certified Partner Program</div>
+      <div class="hub-card-body">Technologies that earn NBPA validation can apply for a Certified Partner designation — giving them access to NBPA channels, player endorsements, and marketing collaboration with THINK450. This creates a revenue stream for the union while ensuring that what reaches players has actually been evaluated.</div>
+      <ul class="hub-card-items">
+        <li>Tiered certification levels (validated, endorsed, certified partner)</li>
+        <li>Licensing fees for NBPA Certified Partner designation</li>
+        <li>THINK450 coordinates brand partnership integration</li>
+        <li>Players can opt in to endorsement opportunities with vetted companies</li>
+        <li>Annual innovation summit showcasing certified technology portfolio</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- NATIONWIDE NETWORK -->
+<section class="light" id="network">
+  <div class="section-label">In-Season Support</div>
+  <h2 class="section-title">Continuity of Care<br>Across All 30 Markets</h2>
+  <div class="divider"></div>
+  <p class="section-body">The offseason is only part of the year. This role builds the support system that travels with players — a curated, NBPA-vetted network of practitioners in every NBA city so that players have access to trusted, independent care no matter where their team plays.</p>
+
+  <div class="network-grid">
+    <div class="network-card">
+      <div class="network-card-bar"></div>
+      <div class="network-type">Medical</div>
+      <div class="network-title">Second-Opinion Physician Network</div>
+      <div class="network-body">Independent, NBPA-vetted orthopedic surgeons, sports medicine physicians, and specialists in all 30 markets. Players receive unbiased second opinions on diagnoses, treatment plans, and return-to-play timelines — independent of team medical staff pressure.</div>
+    </div>
+    <div class="network-card">
+      <div class="network-card-bar"></div>
+      <div class="network-type">Rehab</div>
+      <div class="network-title">Physical Therapy Partners</div>
+      <div class="network-body">Elite physical therapists with NBA player experience, vetted and credentialed by the NBPA. Provides continuity of rehab protocols started at the LA facility, with data sharing back to the NBPA system for comprehensive injury tracking.</div>
+    </div>
+    <div class="network-card">
+      <div class="network-card-bar"></div>
+      <div class="network-type">Performance</div>
+      <div class="network-title">Personal Trainer Integration</div>
+      <div class="network-body">Build systems that connect players' personal trainers to NBPA standards, programming tools, and support resources. The NBPA becomes the backbone infrastructure that personal coaches plug into — not a competitor to the relationships players already trust.</div>
+    </div>
+    <div class="network-card">
+      <div class="network-card-bar"></div>
+      <div class="network-type">Nutrition</div>
+      <div class="network-title">Registered Sports Dietitians</div>
+      <div class="network-body">A network of sports dietitians in each market who can deliver in-person support, meal planning, and supplement guidance during the season — with continuity to the baseline biomarker and metabolic profiles established at the LA facility in the offseason.</div>
+    </div>
+    <div class="network-card">
+      <div class="network-card-bar"></div>
+      <div class="network-type">Mental Health</div>
+      <div class="network-title">Mental Performance & Psychology</div>
+      <div class="network-body">Licensed sports psychologists and certified mental performance consultants available in every market, with anonymous access pathways so players can seek support without stigma. Coordinated with the mental performance center at the LA facility.</div>
+    </div>
+    <div class="network-card">
+      <div class="network-card-bar"></div>
+      <div class="network-type">Recovery</div>
+      <div class="network-title">Bodywork & Recovery Specialists</div>
+      <div class="network-body">Vetted massage therapists, soft tissue specialists, and recovery practitioners available to players in-market during the season. All providers credentialed through NBPA standards and integrated into the player's longitudinal health record.</div>
+    </div>
+  </div>
+</section>
+
+<!-- AI SECTION -->
+<section class="mid" id="ai">
+  <div class="section-label">AI & Data Intelligence</div>
+  <h2 class="section-title">Intelligence at Scale<br>Without Scaling Headcount</h2>
+  <div class="divider"></div>
+  <p class="section-body">AI agents handle the analytical and reporting infrastructure — freeing human staff to focus on high-touch player relationships and clinical decision-making. This is how the NBPA delivers world-class intelligence to 450 players without requiring a world-class-sized budget.</p>
+
+  <div class="ai-layout">
+    <div class="ai-feature-list">
+      <div class="ai-feature">
+        <div class="ai-feature-icon">📊</div>
+        <div class="ai-feature-content">
+          <div class="ai-feature-title">Automated Player Health Reports</div>
+          <div class="ai-feature-desc">AI agents aggregate wearable, biomarker, and training data to generate weekly and monthly individualized player health reports — formatted for players, personal coaches, and NBPA staff without manual analyst time.</div>
+        </div>
+      </div>
+      <div class="ai-feature">
+        <div class="ai-feature-icon">⚠️</div>
+        <div class="ai-feature-content">
+          <div class="ai-feature-title">Injury Risk & Load Flagging</div>
+          <div class="ai-feature-desc">Continuous monitoring of player load, HRV, sleep, and training stress data with automated alerts when thresholds are breached — proactively surfacing risk before injury occurs.</div>
+        </div>
+      </div>
+      <div class="ai-feature">
+        <div class="ai-feature-icon">🔗</div>
+        <div class="ai-feature-content">
+          <div class="ai-feature-title">Multi-Source Data Integration</div>
+          <div class="ai-feature-desc">AI infrastructure unifies data from GPS wearables, force plates, biomarker labs, nutrition tracking, and mental performance tools into a single longitudinal player profile — eliminating the fragmentation that plagues current player health data.</div>
+        </div>
+      </div>
+      <div class="ai-feature">
+        <div class="ai-feature-icon">🔬</div>
+        <div class="ai-feature-content">
+          <div class="ai-feature-title">Technology Validation Analytics</div>
+          <div class="ai-feature-desc">AI agents process validation study data from university research partnerships, generating statistical analyses, summary reports, and comparative assessments of candidate technologies — accelerating the validation pipeline.</div>
+        </div>
+      </div>
+      <div class="ai-feature">
+        <div class="ai-feature-icon">🗺️</div>
+        <div class="ai-feature-content">
+          <div class="ai-feature-title">Care Network Intelligence</div>
+          <div class="ai-feature-desc">Smart matching system that connects players to the right provider in their current city based on their active health profile, preferences, and the specific support they need — removing friction from seeking in-season care.</div>
+        </div>
+      </div>
+      <div class="ai-feature">
+        <div class="ai-feature-icon">🔒</div>
+        <div class="ai-feature-content">
+          <div class="ai-feature-title">Player Data Sovereignty</div>
+          <div class="ai-feature-desc">All AI systems designed around player data ownership — players control what is shared, with whom, and when. The NBPA's AI infrastructure becomes a trust asset, not a surveillance concern. Full HIPAA compliance and consent architecture built in from day one.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="ai-right">
+      <div class="ai-callout">
+        <div class="ai-callout-title">Why AI Changes the Equation</div>
+        <div class="ai-callout-body">Traditionally, delivering individualized health and performance intelligence to 450 players would require dozens of analysts, coordinators, and report writers. AI agents make it possible for a lean NBPA team to deliver premium, personalized insights to every member — with the human staff focused on relationships, clinical decisions, and strategic leadership instead of data wrangling.</div>
+      </div>
+      <div class="ai-saving-box">
+        <div class="ai-saving-title">Efficiency Gains Through Automation</div>
+        <div class="ai-saving-item">
+          <span>Weekly player health reports (450 players)</span>
+          <span class="ai-saving-value">Automated</span>
+        </div>
+        <div class="ai-saving-item">
+          <span>Biomarker & wearable data processing</span>
+          <span class="ai-saving-value">Real-time</span>
+        </div>
+        <div class="ai-saving-item">
+          <span>Technology validation statistical analysis</span>
+          <span class="ai-saving-value">AI-assisted</span>
+        </div>
+        <div class="ai-saving-item">
+          <span>Provider matching & care coordination</span>
+          <span class="ai-saving-value">Intelligent</span>
+        </div>
+        <div class="ai-saving-item">
+          <span>Injury risk modeling & load alerts</span>
+          <span class="ai-saving-value">Continuous</span>
+        </div>
+        <div class="ai-saving-item">
+          <span>Human staff focus</span>
+          <span class="ai-saving-value">High-touch relationships</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- QUALIFICATIONS -->
+<section class="light" id="qualifications">
+  <div class="section-label">What This Role Requires</div>
+  <h2 class="section-title">Qualifications &<br>Profile</h2>
+  <div class="divider"></div>
+  <p class="section-body" style="color: var(--gray-dark);">This is a once-in-a-generation role. It requires someone who has operated at the executive level of professional sports, has deep clinical and performance science expertise, understands the technology landscape from the inside, and has the trust and judgment to represent players' interests in a role that has never existed before.</p>
+
+  <div class="quals-layout">
+    <div class="quals-block">
+      <div class="quals-block-title">Core Requirements</div>
+      <ul class="quals-list">
+        <li>Advanced clinical degree (DPT, MD, ATC, PhD or equivalent) with demonstrated application in elite sport</li>
+        <li>10+ years of progressive experience in player health, performance, or sports medicine leadership</li>
+        <li>Demonstrated experience building or leading a multidisciplinary performance department in professional sport</li>
+        <li>Executive-level project management skills — ability to build systems from scratch, not just manage existing ones</li>
+        <li>Deep understanding of injury prevention, load management, and return-to-play frameworks in NBA or equivalent context</li>
+        <li>Proven ability to earn trust with elite professional athletes and navigate complex stakeholder environments</li>
+        <li>Experience evaluating, procuring, and integrating performance technology across multiple domains</li>
+        <li>Willingness to travel extensively and operate across multiple time zones and markets</li>
+      </ul>
+    </div>
+    <div class="quals-block preferred">
+      <div class="quals-block-title">Preferred Qualifications</div>
+      <ul class="quals-list">
+        <li>Direct experience working with NBA players or in NBA team health and performance departments</li>
+        <li>Prior budget ownership, vendor negotiation, and P&L accountability at a professional sports organization</li>
+        <li>Experience as a technology advisor, validator, or product consultant to sports performance companies</li>
+        <li>Existing relationships with university sports science or sports medicine research programs</li>
+        <li>Understanding of early-stage investment mechanics, startup ecosystems, and technology commercialization</li>
+        <li>Experience designing or deploying AI, data infrastructure, or analytics systems in sports contexts</li>
+        <li>Familiarity with NBPA CBA provisions related to player health, medical rights, and union protocols</li>
+        <li>Demonstrated ability to communicate complex performance science to non-technical stakeholders, including players and ownership</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- KEKE SECTION -->
+<section class="dark" id="keke">
+  <div class="section-label">The Candidate</div>
+  <div class="keke-layout">
+    <div class="keke-left">
+      <div class="keke-name">KEKE<br><span>LYLES</span></div>
+      <div class="keke-title-line">DPT · CSCS · RSCC · PES · FMS · USAW · TPI</div>
+      <p class="keke-body">Keke Lyles is the rare individual who has spent 18 years building exactly what this role demands. From constructing fully integrated performance departments in the NBA to consulting for multiple NBPA members and their personal support teams, to advising some of the most important performance technology companies in the world — Keke is not a candidate for this role. She is the person this role was designed for.</p>
+      <div class="keke-creds">
+        <span class="keke-cred">Atlanta Hawks — Exec. Dir. of Player Performance</span>
+        <span class="keke-cred">Golden State Warriors — Dir. of Performance</span>
+        <span class="keke-cred">Navy Special Warfare</span>
+        <span class="keke-cred">NBPA Player Consultant — Active</span>
+        <span class="keke-cred">Tech Advisory: Sportlight · Dari · Omniscope · BrainLit · Betterguards · ProBio</span>
+        <span class="keke-cred">2015 NBA Strength Coach of the Year</span>
+      </div>
+    </div>
+    <div class="keke-right">
+      <div class="strength-list">
+        <div class="strength-item">
+          <div class="strength-num">01</div>
+          <div class="strength-content">
+            <div class="strength-title">She has built this before</div>
+            <div class="strength-desc">Designed and hired a fully integrated HP department at the Atlanta Hawks — the exact model this NBPA role must build, at the exact level of complexity it requires.</div>
+          </div>
+        </div>
+        <div class="strength-item">
+          <div class="strength-num">02</div>
+          <div class="strength-content">
+            <div class="strength-title">She is already inside the NBPA player ecosystem</div>
+            <div class="strength-desc">Currently serves as dedicated year-round consultant to multiple NBPA members — managing their health, training, and care across team and personal environments simultaneously.</div>
+          </div>
+        </div>
+        <div class="strength-item">
+          <div class="strength-num">03</div>
+          <div class="strength-content">
+            <div class="strength-title">Her technology advisory portfolio is unmatched</div>
+            <div class="strength-desc">Advises companies across GPS, AI motion analysis, biomarker monitoring, recovery tech, player tracking, and precision nutrition — from the inside. She knows what works before others find out.</div>
+          </div>
+        </div>
+        <div class="strength-item">
+          <div class="strength-num">04</div>
+          <div class="strength-content">
+            <div class="strength-title">The DPT changes the medical equation</div>
+            <div class="strength-desc">Clinical authority to lead both the medical operations and the performance science sides of this role — a combination virtually no other candidate brings.</div>
+          </div>
+        </div>
+        <div class="strength-item">
+          <div class="strength-num">05</div>
+          <div class="strength-content">
+            <div class="strength-title">She thinks in systems, not silos</div>
+            <div class="strength-desc">From Navy Special Warfare to NBA front offices to tech startups — Keke's career is defined by connecting disparate pieces into coherent, high-performing systems. That is precisely the skill this role demands.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div>
+    <div class="footer-logo">NBPA // PLAYER PERFORMANCE</div>
+    <div class="footer-tagline">Built for the players. Led by the best.</div>
+  </div>
+  <div class="footer-right">
+    Prepared by Keke Lyles, DPT, CSCS, RSCC<br>
+    lylesperformance@gmail.com · 510.590.0602<br>
+    San Diego, CA · linkedin.com/in/kekelyles-06807aa6
+  </div>
+</footer>
+
+</body>
+</html>
